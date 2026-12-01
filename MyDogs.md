@@ -6,7 +6,7 @@
 
 ## Oakley
 > It was her birthday yesterday!
-> <span style="color: purple;">November 30</span>
+<p style="color:purple">November 30</p>
 
 ![Oakley & Me](DSC_1331.JPG)
 
