@@ -8,7 +8,7 @@
 > It was her birthday yesterday!
 <p style="color:purple">November 30</p>
 
-![Oakley & Me](DSC_1331.JPG)
+<img src="DSC_1331.JPG" alt="Oakley" width="300" />
 
 ## Pippy
 
